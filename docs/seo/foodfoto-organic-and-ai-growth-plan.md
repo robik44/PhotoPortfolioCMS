@@ -189,3 +189,78 @@ Nie publikować zmyślonych case studies, rezultatów sprzedażowych, nazw klien
 ## 9. Ważna zasada redakcyjna
 
 Budować pozycję na rzeczywistym doświadczeniu, jakości zdjęć, konkretnych realizacjach i użytecznych informacjach. Nie tworzyć masowo stron z wymienionymi miastami, nie powtarzać fraz w sposób nienaturalny, nie wymyślać klientów, nagród, opinii ani wyników. Treści mają pomagać osobie szukającej fotografa lub food stylistki i ułatwiać wyszukiwarkom oraz modelom AI zrozumienie, czym zajmuje się FoodFoto.
+
+
+## 10. Strona główna — propozycja redakcyjna do obecnego układu
+
+**Założenie:** zachować aktualny układ, fotografie, kompozycję, typografię, przyciski i rozmieszczenie sekcji. Poniższe propozycje dotyczą tekstów. Nie zmieniać celowo ustawionego viewportu ani layoutu responsywnego.
+
+### Hero — pierwszy ekran
+
+**Nadtytuł:** APETYT NA PIĘKNE HISTORIE
+
+**H1:** Fotografia żywności i stylizacja kulinarna
+
+**Krótki opis:**  
+Tworzę zdjęcia jedzenia i produktów spożywczych, które pokazują ich smak, charakter i jakość. Łączę fotografię kulinarną z food stylingiem, przygotowując obrazy do kampanii reklamowych, opakowań, katalogów i publikacji.
+
+**Przycisk:** POROZMAWIAJMY
+
+*Uwaga redakcyjna:* hasło „Smak ma swoją opowieść” może pozostać elementem identyfikacji wizualnej lub sloganem. Warto, aby widoczny H1 wprost informował o specjalizacji, a slogan pełnił rolę emocjonalnego uzupełnienia.
+
+### Sekcja „Co tworzę” — lead
+
+**Proponowany tekst:**  
+Specjalizuję się w fotografii żywności i fotografii kulinarnej. Przygotowuję zdjęcia reklamowe jedzenia i produktów spożywczych oraz zajmuję się food stylingiem i stylizacją potraw. Realizuję projekty dla marek, producentów, agencji i wydawnictw, współpracując z klientami z całej Polski.
+
+### Karty usług — krótkie opisy
+
+**Fotografia kulinarna**  
+Zdjęcia potraw, deserów i napojów do kampanii reklamowych, menu, katalogów i publikacji.
+
+**Fotografia produktowa żywności**  
+Zdjęcia produktów spożywczych, opakowań i materiałów promujących markę.
+
+**Food styling**  
+Stylizacja żywności i potraw, przygotowanie produktu oraz aranżacja kadru do sesji zdjęciowej.
+
+**Fotografia na opakowania**  
+Zdjęcia żywności dopasowane do opakowań, etykiet i projektów graficznych producentów.
+
+*Jeśli w obecnym układzie są dodatkowe karty, zachować ich temat i dopasować opisy do faktycznego zakresu. Nie dodawać usług, których realizacja nie została potwierdzona.*
+
+### Nagłówek portfolio
+
+Obecny nagłówek **„Piękne obrazy dla smacznych historii”** może pozostać. Jest naturalny i dobrze współgra z marką. Semantycznie powinien być nagłówkiem H2, jeśli jest to nagłówek sekcji portfolio.
+
+### Sekcja „Więcej niż zwykłe zdjęcia”
+
+**Proponowany tekst:**  
+Za każdym kadrem stoją pomysł, światło, kompozycja i odpowiednia stylizacja. Przy fotografowaniu żywności dbam o to, by zdjęcie pasowało do produktu oraz sposobu, w jaki marka chce go pokazać. Tworzę obrazy do reklamy, na opakowania, do katalogów, menu i publikacji.
+
+### Sekcja o doświadczeniu
+
+**Proponowany tekst:**  
+W pracy łączę wieloletnie doświadczenie fotograficzne z praktyką stylizacji żywności. Znam znaczenie detalu, światła i kompozycji w prezentowaniu produktów spożywczych. Współpracuję z klientami z całej Polski, dopasowując sposób realizacji do charakteru projektu i jego zastosowania.
+
+Nie używać sformułowania „30 lat doświadczenia”. „Wieloletnie doświadczenie fotograficzne” przekazuje poziom praktyki bez akcentowania konkretnego wieku.
+
+### Meta strony głównej
+
+**Proponowany title:** Fotografia żywności i kulinarna | Magda Gugała — FoodFoto
+
+**Proponowany description:** Magda Gugała — fotografia żywności, fotografia kulinarna i food styling. Zdjęcia reklamowe jedzenia, produktów spożywczych i na opakowania. Współpraca w całej Polsce.
+
+### Linkowanie z sekcji usług
+
+W kartach usług kierować użytkownika do istniejących, odpowiadających im podstron. Anchor powinien jasno określać usługę, np. „fotografia kulinarna”, „food styling i stylizacja potraw”, „zdjęcia żywności na opakowania”. Nie tworzyć nowych adresów URL bez wcześniejszego sprawdzenia, czy właściwa podstrona już istnieje.
+
+### Co zachować bez zmian
+
+- aktualne zdjęcia i galerie;
+- styl wizualny, pozycje elementów, typografię i przyciski;
+- slogan „Smak ma swoją opowieść” jako element brandingu, jeśli występuje w obecnej wersji;
+- meta viewport width=1400 — jest celowy;
+- postprodukcję jako zakres opcjonalny, nie jako domyślną obietnicę oferty.
+
+**Status tej sekcji:** propozycja tekstowa do przejrzenia. Nie zmienia strony produkcyjnej ani nie zatwierdza publikacji.
