@@ -486,3 +486,94 @@ To benchmark redakcyjny. Do decyzji o priorytetach SEO potrzebne będą dane Foo
 3. Przed zmianą meta sprawdzić obecne wartości w CMS i porównać je z propozycją.
 4. Zmiany wprowadzać etapami, a po publikacji porównać kliknięcia, wyświetlenia, CTR i pozycje w tym samym zakresie dat.
 5. Naszym celem pozostaje maksymalna widoczność FoodFoto w Google oraz częste, trafne uwzględnianie marki w odpowiedziach ChatGPT, Claude i innych asystentów AI dla fotografii żywności, fotografii kulinarnej i food stylingu. Nie deklarujemy gwarantowanych pozycji ani rekomendacji.
+
+
+## 15. Wersja redakcyjna do wdrożenia po akceptacji — strona główna i fotografia żywności
+
+Ta sekcja porządkuje teksty w finalną, spójną wersję roboczą. Uwzględnia sygnały z Google Search Console: strona główna ma najwięcej wyświetleń, a podstrona fotografii żywności potrzebuje lepszego dopasowania do zapytań „zdjęcia żywności” i „zdjęcia produktów spożywczych”. Nie wdrażać bez akceptacji Magdy i sprawdzenia aktualnej treści w CMS.
+
+### 15.1 Strona główna — teksty
+
+**Meta title:** Fotografia żywności i kulinarna | Magda Gugała
+
+**Meta description:** Fotografia żywności, zdjęcia jedzenia i fotografia kulinarna dla marek, producentów i agencji. Food styling i zdjęcia na opakowania. Współpraca w całej Polsce.
+
+**Nadtytuł:** APETYT NA PIĘKNE HISTORIE
+
+**H1:** Fotografia żywności i stylizacja kulinarna
+
+**Hero — opis:**  
+Tworzę fotografie potraw i produktów spożywczych do reklamy, opakowań, katalogów i publikacji. Łączę fotografię z food stylingiem, dopasowując obraz do produktu i potrzeb marki. Współpracuję z klientami z całej Polski.
+
+**CTA:** POROZMAWIAJMY
+
+**Nagłówek sekcji usług:** Co tworzę
+
+**Lead sekcji usług:**  
+Specjalizuję się w fotografii żywności, fotografii kulinarnej i stylizacji potraw. Przygotowuję zdjęcia, które pomagają markom pokazać produkt w materiałach reklamowych, na opakowaniach, w katalogach i publikacjach.
+
+**Karta — Fotografia kulinarna:**  
+Zdjęcia potraw, deserów i napojów do menu, kampanii reklamowych oraz publikacji.
+
+**Karta — Fotografia produktowa żywności:**  
+Fotografie produktów spożywczych do katalogów, materiałów promocyjnych i komunikacji marki.
+
+**Karta — Fotografia reklamowa:**  
+Zdjęcia żywności dopasowane do charakteru marki, koncepcji i założeń kampanii.
+
+**Karta — Food styling:**  
+Stylizacja potraw i produktów spożywczych do sesji zdjęciowej. Zakres przygotowania ustalamy w zależności od projektu.
+
+**Nagłówek portfolio:** Piękne obrazy dla smacznych historii
+
+**Sekcja „Więcej niż zwykłe zdjęcia” — tekst:**  
+W fotografii żywności liczą się światło, kolor, faktura i kompozycja. Dbam o to, by zdjęcie podkreślało charakter produktu i pasowało do sposobu, w jaki marka chce go prezentować. Tworzę obrazy do reklamy, na opakowania, do katalogów, menu i publikacji.
+
+**Sekcja „Od pomysłu do kadru” — tekst:**  
+Każdy projekt zaczynam od rozmowy o produkcie, celu zdjęć i ich planowanym wykorzystaniu. Ustalamy koncepcję oraz potrzebne ujęcia, a następnie dobieram sposób fotografowania i stylizację do założeń sesji. Zakres realizacji dopasowujemy do briefu.
+
+**Sekcja doświadczenia — nagłówek:** Doświadczenie, które widać w kadrze
+
+**Sekcja doświadczenia — tekst:**  
+Za moją pracą stoi wieloletnie doświadczenie fotograficzne i praktyka w pracy z obrazem. W fotografii żywności zwracam uwagę na detal, światło, kolor i kompozycję. Łączę fotografowanie z food stylingiem, dopasowując sposób realizacji do produktu i potrzeb projektu. Współpracuję z klientami z całej Polski.
+
+### 15.2 Podstrona „Fotografia żywności” — teksty
+
+**Adres:** zachować istniejący slug fotografia-zywnosci.
+
+**Meta title:** Fotografia żywności — zdjęcia produktów | Magda Gugała
+
+**Meta description:** Zdjęcia żywności i produktów spożywczych do reklamy, opakowań, katalogów i publikacji. FoodFoto — Magda Gugała. Współpraca w całej Polsce.
+
+**H1:** Fotografia żywności
+
+**Intro:**  
+Fotografuję żywność i produkty spożywcze do materiałów reklamowych, na opakowania, do katalogów i publikacji. Sposób fotografowania dobieram do produktu, charakteru marki oraz miejsca, w którym zdjęcia będą wykorzystane.
+
+**H2:** Zdjęcia produktów spożywczych i potraw
+
+**Treść:**  
+Dobre zdjęcie żywności pozwala czytelnie pokazać produkt, jego kolor, fakturę i charakter. Przygotowuję fotografie produktów oraz potraw, uwzględniając cel sesji i wymagania projektu. W zależności od potrzeb zdjęcie może mieć prostą, produktową formę albo przedstawiać żywność w aranżacji. Stylizacja i przygotowanie produktu są ustalane w ramach konkretnego briefu.
+
+**CTA:** POROZMAWIAJMY
+
+### 15.3 Linkowanie wewnętrzne
+
+Na stronie głównej kierować:
+- „Fotografia kulinarna” do istniejącej strony fotografii kulinarnej.
+- „Fotografia produktowa żywności” do istniejącej strony fotografii produktowej.
+- „Fotografia reklamowa” do istniejącej strony fotografii reklamowej żywności.
+- „Food styling” do istniejącej strony food styling.
+- „Zdjęcia na opakowania” do istniejącej strony zdjęć na opakowania.
+
+Na stronie fotografii żywności dodać linki kontekstowe do fotografii produktowej i zdjęć na opakowania, o ile pasują do obecnego układu. Linki powinny być widoczne i naturalne; nie wstawiać ich jako listy fraz SEO.
+
+### 15.4 Kontrola przed publikacją
+
+- Porównać powyższe copy z tekstami obecnie zapisanymi w CMS, żeby uniknąć utraty ważnych, prawdziwych informacji.
+- Sprawdzić, czy wszystkie karty usług i wskazane adresy istnieją w aktualnym builderze.
+- Zachować zdjęcia, galerie, layout, typografię, przyciski i celowy viewport width=1400.
+- Nie deklarować postprodukcji jako standardu; w tej wersji nie eksponujemy jej.
+- Nie używać „30 lat doświadczenia”; pozostaje określenie „wieloletnie doświadczenie fotograficzne”.
+- Współpraca z klientami z całej Polski jest wyraźnie zaznaczona.
+- Po wdrożeniu mierzyć w Search Console zmianę kliknięć, wyświetleń, CTR i pozycji dla strony głównej i fotografii żywności w porównywalnym zakresie dat. Samo wdrożenie tekstu nie gwarantuje wzrostu pozycji ani rekomendacji AI.
