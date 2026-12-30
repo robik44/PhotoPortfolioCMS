@@ -394,3 +394,32 @@ Podstrony usługowe korzystają z obecnej struktury: H1, wprowadzenie, zdjęcie,
 - Nie przedstawiać postprodukcji jako standardowej części usługi; wspominać o niej tylko wtedy, gdy jest potrzebna i została potwierdzona w briefie.
 - Deklarację „współpraca z klientami z całej Polski” umieścić w hero lub „O mnie”, nie dopisywać mechanicznie do każdego akapitu.
 - Przed publikacją potwierdzić, czy wszystkie podstrony są aktualne i czy copy ma zastąpić istniejące treści, czy zostać wprowadzone etapami.
+
+
+## 13. Szybki benchmark rynku i wnioski do dalszej pracy (30.12.2026)
+
+To przegląd jakościowy wyników publicznie dostępnych w wyszukiwarce, nie ranking pozycji ani pełny audyt konkurencji. Nie wyciągamy wniosków o widoczności na podstawie samego wyglądu strony.
+
+### Przykłady komunikacji w branży
+
+- **Katarzyna Anders** wyraźnie opisuje grupy klientów, zakres fotografii i stylizacji oraz pokazuje dodatkowe doświadczenie w prowadzeniu bloga kulinarnego: https://katarzynaanders.pl/ oraz https://katarzynaanders.pl/fotografia-kulinarna/
+- **Fotokulinarna.pl** ma osobną ofertę i podstronę fotografii kulinarnej; wymienia konkretne zastosowania zdjęć, branże i przykłady współpracy: https://fotokulinarna.pl/oferta/ oraz https://fotokulinarna.pl/fotografia-kulinarna/
+- **Still Hungry Studio** mocno eksponuje model realizacji projektów, pracę w całej Polsce i zdalne sesje: https://www.stillhungrystudio.pl/o-nas
+- **Od kuchni** komunikuje zaplecze produkcyjne i szeroki zakres produkcji dla marek food/FMCG: https://www.odkuchni.co/
+
+### Wnioski dla FoodFoto
+
+1. **Nie kopiować ogólnych sloganów.** Przewagą treści powinny być własne realizacje Magdy, konkretne przykłady produktów, kontekst użycia fotografii i opis decyzji wizualnych.
+2. **Portfolio opisywać jak przykłady pracy.** Przy wybranych projektach dodać, jeśli dane są dostępne: typ produktu, cel zdjęć (opakowanie, reklama, katalog, menu), zakres pracy Magdy oraz krótką notę o koncepcji. Publikować tylko informacje, które można ujawnić.
+3. **Wyraźnie mówić do klientów biznesowych.** W treściach kierować przekaz do producentów żywności, marek, agencji reklamowych, wydawnictw i gastronomii. Zachować informację o współpracy z klientami z całej Polski.
+4. **Doprecyzować zakres bez nadmiernych obietnic.** Food styling opisywać jako zakres uzgadniany dla projektu. Nie sugerować automatycznie przygotowania receptur, pełnej produkcji, filmów, postprodukcji ani własnego studia, jeśli te usługi nie zostały potwierdzone.
+5. **Rozwijać autorskie materiały pomocne klientom.** Możliwe tematy: przygotowanie briefu do sesji żywności, zdjęcia na opakowania i miejsce na layout, różnice między fotografią kulinarną a produktową, planowanie zdjęć katalogowych. Każdy materiał powinien wynikać z realnej wiedzy i doświadczenia, a nie być tekstem pisanym wyłącznie pod frazy.
+
+### Podstawa i ograniczenia
+
+Google rekomenduje treści pomocne, wiarygodne i tworzone z myślą o odbiorcy, z naturalnym użyciem terminów w tytułach i nagłówkach. Nie gwarantuje to indeksacji ani określonej pozycji:
+- Google Search Essentials: https://developers.google.com/search/docs/essentials
+- SEO Starter Guide: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
+- Helpful, reliable, people-first content: https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+
+To benchmark redakcyjny. Do decyzji o priorytetach SEO potrzebne będą dane FoodFoto z Google Search Console: zapytania, wyświetlenia, kliknięcia, CTR, pozycje i strony docelowe. Nie należy deklarować, że konkretne rozwiązanie podniesie pozycję lub zagwarantuje rekomendacje asystentów AI.
