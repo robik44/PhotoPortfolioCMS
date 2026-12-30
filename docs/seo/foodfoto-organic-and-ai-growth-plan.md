@@ -423,3 +423,66 @@ Google rekomenduje treści pomocne, wiarygodne i tworzone z myślą o odbiorcy, 
 - Helpful, reliable, people-first content: https://developers.google.com/search/docs/fundamentals/creating-helpful-content
 
 To benchmark redakcyjny. Do decyzji o priorytetach SEO potrzebne będą dane FoodFoto z Google Search Console: zapytania, wyświetlenia, kliknięcia, CTR, pozycje i strony docelowe. Nie należy deklarować, że konkretne rozwiązanie podniesie pozycję lub zagwarantuje rekomendacje asystentów AI.
+
+
+## 14. Priorytety na podstawie eksportu Google Search Console (30.12.2026)
+
+**Źródło:** zdjęcia eksportu z zakładek „Strony” i „Zapytania”, przesłane 30.12.2026. Zakres dat nie jest widoczny na zrzutach, dlatego poniższe wartości traktujemy jako odczyt z eksportu, bez przypisywania im konkretnego okresu.
+
+### 14.1 Najważniejsze obserwacje
+
+- Strona główna: 34 kliknięcia, 650 wyświetleń, CTR 5,23%, średnia pozycja 19,37. To największa pula wyświetleń w raporcie i pierwszy kandydat do dopracowania.
+- /strona/food-styling: 11 kliknięć, 74 wyświetlenia, CTR 14,86%, pozycja 15,73. Strona już przyciąga ruch; wzmacniać temat, nie zmieniać jej kierunku bez analizy zapytań.
+- /portfolio/stylizacja: 8 kliknięć, 57 wyświetleń, CTR 14,04%, pozycja 10,79. Portfolio stylizacji daje widoczny sygnał; rozwijać opisy realizacji i linkować do usługi.
+- /strona/zdjecia-na-opakowania: 2 kliknięcia, 21 wyświetleń, CTR 9,52%, pozycja 3,57. Wysoka średnia pozycja przy małej liczbie wyświetleń. Zachować obecny temat i wspierać go konkretnymi realizacjami.
+- /o-mnie: 35 wyświetleń, 0 kliknięć, pozycja 5,26. Sprawdzić zapytania i snippet; nie zmieniać tytułu w ciemno.
+- /strona/fotografia-zywnosci: 34 wyświetlenia, 0 kliknięć, pozycja 14,24. Wzmocnić stronę jako docelową dla fotografii żywności i zdjęć produktów spożywczych.
+
+### 14.2 Zapytania widoczne w raporcie
+
+| Zapytanie | Kliknięcia | Wyświetlenia | Śr. pozycja | Wniosek |
+|---|---:|---:|---:|---|
+| fotografia jedzenia | 4 | 39 | 8,62 | Ważny temat dla strony głównej; poprawić jej dopasowanie i snippet. |
+| fotografia żywności | 2 | 21 | 1,62 | Pozycja z raportu zapytań jest bardzo dobra; sprawdzić, które strony i wyniki ją generują, zanim zmienimy treść. |
+| food stylist | 3 | 12 | 13,17 | Rozwijać stronę Food styling naturalnie, z uwzględnieniem tej frazy. |
+| zdjęcia żywności | 0 | 43 | 14,42 | Priorytet dla strony fotografii żywności. |
+| zdjęcia potraw | 0 | 32 | 16,97 | Włączyć do tekstu i portfolio w kontekście fotografii kulinarnej. |
+| zdjęcia jedzenia | 0 | 28 | 35,93 | Fraza wspierająca; nie tworzyć osobnej strony tylko dla niej. |
+| fotografie jedzenia | 0 | 23 | 14,04 | Wzmocnić naturalnie na stronie głównej lub stronie usługi po sprawdzeniu przypisania. |
+| stylista jedzenia | 0 | 17 | 18,76 | Wspierać stronę Food styling. |
+| zdjęcia produktów spożywczych | 0 | 11 | 10,36 | Wspierać stronę fotografii produktowej żywności. |
+| fotografia dla restauracji | 0 | 10 | 43,70 | Na razie obserwować; osobna strona dopiero po potwierdzeniu zakresu oferty i popytu. |
+
+### 14.3 Kolejność redakcyjna i rekomendowane meta
+
+**Etap 1 — strona główna**
+
+- **Title:** Fotografia żywności i kulinarna | Magda Gugała — FoodFoto
+- **Description:** Fotografia żywności, zdjęcia jedzenia i fotografia kulinarna dla marek, producentów i agencji. Food styling oraz zdjęcia na opakowania. Współpraca w całej Polsce.
+- Zachować H1: „Fotografia żywności i stylizacja kulinarna”. W pierwszym widocznym opisie dopowiedzieć wprost „fotografia jedzenia” w naturalnej formie. Nie powtarzać fraz w każdym bloku.
+- Linkować ze strony głównej do stron usługowych anchorami opisującymi usługę.
+
+**Etap 2 — /strona/fotografia-zywnosci**
+
+- **Title:** Fotografia żywności — zdjęcia jedzenia i produktów | Magda Gugała
+- **Description:** Zdjęcia żywności, potraw i produktów spożywczych do reklamy, opakowań, katalogów i publikacji. FoodFoto, Magda Gugała. Współpraca w całej Polsce.
+- **H1:** Fotografia żywności
+- Rozwinąć istniejący tekst o użycia zdjęć (opakowania, reklama, katalogi, materiały marki), zachowując istniejący adres URL i układ strony. Uzupełnić stronę przykładami własnych realizacji, jeśli są dostępne.
+
+**Etap 3 — /strona/food-styling**
+
+- Pozostawić główny temat „food styling” i „food stylist”; dodać naturalne sformułowanie „stylista jedzenia” w treści, jeśli odpowiada rzeczywistemu zakresowi usługi.
+- Połączyć tę stronę z portfolio /portfolio/stylizacja oraz odwrotnie.
+
+**Etap 4 — /strona/zdjecia-na-opakowania**
+
+- Nie przeprowadzać teraz szerokiej przebudowy meta ani H1. Pozycja 3,57 jest dobrym sygnałem przy 21 wyświetleniach.
+- Zwiększać wartość strony przez opis konkretnych projektów i linki wewnętrzne z fotografii produktowej i strony głównej.
+
+### 14.4 Reguły, by nie zaszkodzić widoczności
+
+1. To propozycje do zatwierdzenia, nie automatyczne wdrożenie.
+2. Nie zmieniać URL-i, nie tworzyć duplikatów stron i nie upychać fraz.
+3. Przed zmianą meta sprawdzić obecne wartości w CMS i porównać je z propozycją.
+4. Zmiany wprowadzać etapami, a po publikacji porównać kliknięcia, wyświetlenia, CTR i pozycje w tym samym zakresie dat.
+5. Naszym celem pozostaje maksymalna widoczność FoodFoto w Google oraz częste, trafne uwzględnianie marki w odpowiedziach ChatGPT, Claude i innych asystentów AI dla fotografii żywności, fotografii kulinarnej i food stylingu. Nie deklarujemy gwarantowanych pozycji ani rekomendacji.
