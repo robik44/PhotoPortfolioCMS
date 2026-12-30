@@ -391,6 +391,6 @@ Podstrony usługowe korzystają z obecnej struktury: H1, wprowadzenie, zdjęcie,
 
 - Zachować obecne adresy URL, zdjęcia, przyciski i kompozycję CMS.
 - Nie tworzyć dodatkowych podstron o zbliżonych tematach; każda z sześciu stron ma jasno rozdzieloną intencję.
-- Не использовать постобработку как стандартное обещание услуги; упоминать её только если это действительно нужно и подтверждено брифом.
+- Nie przedstawiać postprodukcji jako standardowej części usługi; wspominać o niej tylko wtedy, gdy jest potrzebna i została potwierdzona w briefie.
 - Deklarację „współpraca z klientami z całej Polski” umieścić w hero lub „O mnie”, nie dopisywać mechanicznie do każdego akapitu.
 - Przed publikacją potwierdzić, czy wszystkie podstrony są aktualne i czy copy ma zastąpić istniejące treści, czy zostać wprowadzone etapami.
