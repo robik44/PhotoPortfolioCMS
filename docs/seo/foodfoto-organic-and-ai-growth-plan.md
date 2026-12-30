@@ -51,7 +51,7 @@ Fotografia kulinarna pomaga pokazać potrawę tak, by odbiorca dostrzegł jej sm
 
 Każda sesja zaczyna się od ustalenia celu zdjęć, stylu marki i sposobu wykorzystania materiałów. Odpowiednie światło, kompozycja, dobór tła oraz stylizacja potraw tworzą spójny obraz, który pracuje na komunikację produktu.
 
-Zakres współpracy może obejmować przygotowanie i stylizację potraw, wykonanie zdjęć oraz opracowanie finalnych materiałów — w zależności od briefu i ustaleń.
+Zakres współpracy może obejmować przygotowanie i stylizację potraw oraz wykonanie zdjęć, w zależności od briefu i ustaleń.
 
 **CTA:** Porozmawiajmy o sesji kulinarnej.
 
@@ -65,7 +65,7 @@ Dobre zdjęcie produktu spożywczego pokazuje jego wygląd, jakość i detale w 
 
 Zdjęcia mogą być przygotowane do wykorzystania w katalogach, sklepach internetowych, materiałach promocyjnych, kampaniach oraz na stronach marki. Styl sesji dobieram do produktu i jego odbiorców: od ujęć prostych i precyzyjnych po bardziej aranżowane kompozycje.
 
-W zależności od projektu zakres obejmuje stylizację produktu, przygotowanie planu zdjęciowego, fotografię i postprodukcję.
+W zależności od projektu zakres obejmuje stylizację produktu, przygotowanie planu zdjęciowego i fotografię.
 
 **CTA:** Wyślij brief lub zapytaj o wycenę.
 
@@ -129,7 +129,7 @@ Rodzaj ujęć dobieramy do produktu oraz kanału publikacji. W briefie warto okr
 
 Zajmuję się fotografią żywności, fotografią kulinarną i stylizacją potraw. Pracuję nad obrazem jedzenia i produktów spożywczych, dopasowując sposób fotografowania oraz stylizację do charakteru marki i celu sesji.
 
-Moje doświadczenie fotograficzne obejmuje około 30 lat pracy z obrazem. W projektach dla branży spożywczej łączę fotograficzne spojrzenie z przygotowaniem i stylizacją żywności. Tworzę zdjęcia wykorzystywane w materiałach reklamowych, na opakowaniach, w katalogach, menu i publikacjach.
+Za moją pracą stoi wieloletnie doświadczenie fotograficzne i praktyka w pracy z obrazem. W projektach dla branży spożywczej łączę fotograficzne spojrzenie z przygotowaniem i stylizacją żywności. Tworzę zdjęcia wykorzystywane w materiałach reklamowych, na opakowaniach, w katalogach, menu i publikacjach. Współpracuję z klientami z całej Polski.
 
 Współpracuję z klientami przy określaniu koncepcji oraz zakresu sesji. Mogę realizować projekt fotograficzny i stylizacyjny albo uczestniczyć w produkcji jako food stylistka, zgodnie z potrzebami zespołu.
 
@@ -164,9 +164,9 @@ Nie publikować zmyślonych case studies, rezultatów sprzedażowych, nazw klien
 
 ## 7. Pytania kontrolne przed publikacją
 
-- Czy „około 30 lat doświadczenia” jest aktualne i ma pozostać w treści?
+- Czy określenie „wieloletnie doświadczenie” dobrze oddaje doświadczenie Magdy i ma pozostać w treści?
 - Które marki / projekty można wymienić publicznie i pokazać w portfolio?
-- Czy zakres usługi obejmuje postprodukcję oraz przygotowanie potraw we wszystkich opisanych rodzajach sesji?
+- Czy przygotowanie potraw należy do zakresu każdej z opisanych usług?
 - Czy obsługa ogólnopolska jest właściwą deklaracją dla wszystkich usług?
 - Które profile Magdy Gugały są oficjalne i powinny trafić do sameAs?
 - Które strony usług istnieją już w CMS i czy teksty mają je zastąpić, czy zostać włączone do obecnych sekcji?
