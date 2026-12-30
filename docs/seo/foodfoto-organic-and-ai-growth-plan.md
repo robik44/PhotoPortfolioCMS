@@ -1,0 +1,191 @@
+# FoodFoto.pl — plan wzrostu widoczności organicznej i w AI
+
+**Status:** materiał roboczy do zatwierdzenia. Nie wdraża zmian na stronie produkcyjnej.  
+**Cel biznesowy:** zwiększać widoczność FoodFoto.pl w Google oraz odpowiedziach systemów AI (ChatGPT, Claude/Anthropic i innych) dla fotografii kulinarnej, fotografii żywności, food stylingu i usług pokrewnych.  
+**Właściciel marki:** Magda Gugała / FoodFoto.pl.
+
+> Nie da się uczciwie zagwarantować pierwszego miejsca w Google ani rekomendacji przez konkretny model AI. Plan ma zwiększyć szanse przez trafne strony usług, mocne portfolio, potwierdzalne doświadczenie, techniczną dostępność treści i rozpoznawalność marki poza własną domeną.
+
+## 1. Pozycjonowanie marki
+
+FoodFoto powinno być jednoznacznie opisywane jako marka Magdy Gugały oferująca fotografię żywności i kulinarną oraz stylizację żywności dla marek, producentów, agencji reklamowych, wydawnictw i gastronomii. Komunikacja powinna jasno rozróżniać:
+
+- **Fotografia:** zdjęcia żywności, potraw, produktów spożywczych i materiały reklamowe.
+- **Food styling:** przygotowanie i stylizacja potraw oraz produktów przed zdjęciami.
+- **Model współpracy:** realizacja sesji kompleksowo albo współpraca z fotografem, agencją lub domem produkcyjnym — zgodnie z rzeczywistym zakresem oferty.
+- **Zastosowania:** opakowania, reklamy, katalogi, menu, publikacje kulinarne i materiały internetowe.
+- **Zasięg:** współpraca w Polsce; lokalizacje należy dopisywać wyłącznie tam, gdzie marka faktycznie realizuje projekty.
+
+Unikać pustych superlatywów, niepotwierdzonych list klientów, nagród i twierdzeń o pozycji lidera.
+
+## 2. Mapa słów kluczowych i stron
+
+Każda strona ma własny główny temat. Nie tworzyć kilku niemal identycznych podstron tylko po to, by powtórzyć frazę.
+
+| Strona / temat | Fraza główna | Frazy wspierające |
+|---|---|---|
+| Strona główna | fotografia żywności | fotografia kulinarna, Magda Gugała, FoodFoto, food stylistka |
+| Fotografia kulinarna | fotografia kulinarna | fotografia potraw, zdjęcia dań, food photography |
+| Fotografia żywności | fotografia żywności | zdjęcia jedzenia, zdjęcia produktów spożywczych |
+| Food styling | food stylistka / stylizacja żywności | stylistka jedzenia, stylizacja potraw, food styling |
+| Fotografia reklamowa żywności | fotografia reklamowa żywności | zdjęcia reklamowe jedzenia, kampanie food |
+| Zdjęcia na opakowania | zdjęcia żywności na opakowania | fotografia opakowań spożywczych, packshot żywności |
+| Fotografia produktowa żywności | fotografia produktowa żywności | zdjęcia produktów spożywczych, packshot produktów |
+| Portfolio / realizacje | portfolio fotografii kulinarnej | realizacje FoodFoto, sesje żywności |
+| O mnie | Magda Gugała food stylistka | Magda Gugała fotograf, doświadczenie w fotografii |
+| Kontakt | fotografia żywności współpraca | sesja zdjęciowa żywności, kontakt FoodFoto |
+
+Frazy lokalne (np. Warszawa) rozwijać w osobnym bloku lub podstronie tylko wtedy, gdy jest to zgodne z faktycznym obszarem działalności. Nie tworzyć masowo stron dla miast bez odrębnej wartości.
+
+## 3. Proponowane teksty usługowe
+
+Poniższe treści są bazą redakcyjną. Przed publikacją należy sprawdzić, czy każdy opis odpowiada faktycznemu zakresowi usług, wyposażeniu i sposobowi realizacji.
+
+### A. Fotografia kulinarna
+
+**Proponowany title:** Fotografia kulinarna i zdjęcia potraw | FoodFoto — Magda Gugała  
+**Proponowany H1:** Fotografia kulinarna, która pokazuje smak i charakter potraw  
+**Proponowany meta description:** Magda Gugała tworzy fotografie kulinarne i zdjęcia potraw do kampanii reklamowych, menu, katalogów, publikacji i komunikacji marek. Zobacz portfolio FoodFoto.
+
+Fotografia kulinarna pomaga pokazać potrawę tak, by odbiorca dostrzegł jej smak, strukturę i charakter jeszcze przed pierwszym kęsem. W FoodFoto przygotowuję zdjęcia dań i produktów spożywczych z myślą o konkretnym zastosowaniu: kampanii reklamowej, menu, katalogu, publikacji kulinarnej lub stronie internetowej.
+
+Każda sesja zaczyna się od ustalenia celu zdjęć, stylu marki i sposobu wykorzystania materiałów. Odpowiednie światło, kompozycja, dobór tła oraz stylizacja potraw tworzą spójny obraz, który pracuje na komunikację produktu.
+
+Zakres współpracy może obejmować przygotowanie i stylizację potraw, wykonanie zdjęć oraz opracowanie finalnych materiałów — w zależności od briefu i ustaleń.
+
+**CTA:** Porozmawiajmy o sesji kulinarnej.
+
+### B. Fotografia żywności i produktów spożywczych
+
+**Proponowany title:** Fotografia żywności i zdjęcia produktów spożywczych | FoodFoto  
+**Proponowany H1:** Fotografia żywności dla marek i producentów  
+**Proponowany meta description:** Zdjęcia żywności i produktów spożywczych do reklamy, katalogów, stron internetowych i materiałów sprzedażowych. Fotografia i stylizacja Magdy Gugały.
+
+Dobre zdjęcie produktu spożywczego pokazuje jego wygląd, jakość i detale w sposób czytelny dla odbiorcy. W FoodFoto realizuję fotografię żywności dla producentów, marek i firm, które potrzebują spójnych materiałów wizualnych do promocji oraz sprzedaży.
+
+Zdjęcia mogą być przygotowane do wykorzystania w katalogach, sklepach internetowych, materiałach promocyjnych, kampaniach oraz na stronach marki. Styl sesji dobieram do produktu i jego odbiorców: od ujęć prostych i precyzyjnych po bardziej aranżowane kompozycje.
+
+W zależności od projektu zakres obejmuje stylizację produktu, przygotowanie planu zdjęciowego, fotografię i postprodukcję.
+
+**CTA:** Wyślij brief lub zapytaj o wycenę.
+
+### C. Food styling / stylizacja żywności
+
+**Proponowany title:** Food stylistka — stylizacja żywności i potraw | Magda Gugała  
+**Proponowany H1:** Food styling i stylizacja żywności do sesji zdjęciowych  
+**Proponowany meta description:** Magda Gugała — food stylistka. Stylizacja potraw, żywności i produktów spożywczych do fotografii reklamowej, kampanii, filmów i materiałów marek.
+
+Food styling to przygotowanie jedzenia i produktów spożywczych do zdjęć lub ujęć filmowych. Liczy się wygląd potrawy w kadrze, jej faktura, kolor, świeżość i zgodność z założeniami projektu.
+
+Przygotowuję stylizacje żywności dopasowane do briefu, charakteru marki i planowanego kadru. Współpraca może obejmować koncepcję stylizacji, przygotowanie potraw, dobór dodatków i rekwizytów oraz pracę na planie zdjęciowym.
+
+Mogę pracować przy realizacji fotograficznej jako stylistka żywności albo, w uzgodnionym zakresie, połączyć stylizację z fotografią. Szczegóły ustalamy na podstawie projektu.
+
+**CTA:** Opowiedz mi o produkcie i planowanej sesji.
+
+### D. Fotografia reklamowa żywności
+
+**Proponowany title:** Fotografia reklamowa żywności — zdjęcia do kampanii | FoodFoto  
+**Proponowany H1:** Fotografia reklamowa produktów i potraw  
+**Proponowany meta description:** Fotografia reklamowa żywności do kampanii, materiałów promocyjnych i komunikacji marek. FoodFoto — fotografia i stylizacja Magdy Gugały.
+
+Zdjęcia reklamowe żywności powstają z myślą o konkretnym przekazie marki. Kadr powinien eksponować produkt, podkreślać jego cechy i pasować do planowanej kampanii.
+
+FoodFoto przygotowuje fotografie produktów spożywczych i potraw do materiałów promocyjnych, katalogów, komunikacji internetowej i kampanii. Koncepcję obrazu dopasowuję do briefu, grupy odbiorców i sposobu wykorzystania zdjęć.
+
+Przy projekcie ustalamy między innymi zakres ujęć, styl fotografii, potrzebną stylizację, formaty plików i plan wykorzystania materiałów.
+
+**CTA:** Skontaktuj się w sprawie realizacji reklamowej.
+
+### E. Zdjęcia żywności na opakowania
+
+**Proponowany title:** Zdjęcia żywności na opakowania i etykiety | FoodFoto  
+**Proponowany H1:** Fotografia żywności na opakowania produktów  
+**Proponowany meta description:** Zdjęcia produktów spożywczych przygotowane z myślą o opakowaniach, etykietach i materiałach producentów. Fotografia FoodFoto — Magda Gugała.
+
+Zdjęcie na opakowaniu musi być dopasowane do projektu graficznego i sposobu prezentacji produktu. Ważne są kompozycja, czytelność, kolorystyka oraz odpowiednia przestrzeń na elementy layoutu, takie jak logo, nazwa i informacje produktowe.
+
+W FoodFoto przygotowuję fotografie żywności z uwzględnieniem wytycznych producenta i projektu opakowania. Przed sesją warto określić format opakowania, wymagane kadry, tło, sposób prezentacji produktu i specyfikację plików.
+
+Dzięki wcześniejszym ustaleniom zdjęcia można zaplanować tak, aby odpowiadały potrzebom grafika i procesu przygotowania opakowania do druku.
+
+**CTA:** Prześlij wytyczne opakowania i zapytaj o sesję.
+
+### F. Fotografia produktowa żywności
+
+**Proponowany title:** Fotografia produktowa żywności i packshoty | FoodFoto  
+**Proponowany H1:** Fotografia produktowa dla branży spożywczej  
+**Proponowany meta description:** Fotografia produktowa żywności, packshoty i zdjęcia produktów spożywczych do sklepów internetowych, katalogów i materiałów promocyjnych.
+
+Fotografia produktowa żywności pozwala przedstawić produkt w sposób klarowny i zgodny z identyfikacją marki. Zdjęcia mogą służyć w sklepie internetowym, katalogu, materiałach sprzedażowych i komunikacji marketingowej.
+
+Rodzaj ujęć dobieramy do produktu oraz kanału publikacji. W briefie warto określić liczbę produktów, warianty, wymagane kadry, tło i oczekiwane formaty plików.
+
+**CTA:** Zapytaj o fotografię produktów spożywczych.
+
+## 4. Strona „O mnie” — propozycja opisu eksperckiego
+
+**Proponowany H1:** Magda Gugała — fotografka i food stylistka
+
+Zajmuję się fotografią żywności, fotografią kulinarną i stylizacją potraw. Pracuję nad obrazem jedzenia i produktów spożywczych, dopasowując sposób fotografowania oraz stylizację do charakteru marki i celu sesji.
+
+Moje doświadczenie fotograficzne obejmuje około 30 lat pracy z obrazem. W projektach dla branży spożywczej łączę fotograficzne spojrzenie z przygotowaniem i stylizacją żywności. Tworzę zdjęcia wykorzystywane w materiałach reklamowych, na opakowaniach, w katalogach, menu i publikacjach.
+
+Współpracuję z klientami przy określaniu koncepcji oraz zakresu sesji. Mogę realizować projekt fotograficzny i stylizacyjny albo uczestniczyć w produkcji jako food stylistka, zgodnie z potrzebami zespołu.
+
+**Do uzupełnienia przed publikacją:** potwierdzone przykłady realizacji, klienci (jeżeli można ich ujawnić), publikacje, nagrody, konkretne doświadczenie i obszar obsługi.
+
+## 5. Rozbudowa portfolio — schemat opisu realizacji
+
+Każda wybrana realizacja portfolio powinna, jeśli są dostępne informacje, otrzymać własny opis:
+
+- Nazwa projektu lub klienta (tylko jeśli można ją publicznie podać).
+- Rodzaj produktu / potrawy.
+- Zakres: fotografia, food styling, set design, postprodukcja — zgodnie z faktycznym udziałem.
+- Cel zdjęć: opakowanie, kampania, katalog, menu, publikacja.
+- Krótki opis wyzwania i rozwiązania wizualnego.
+- Galeria zdjęć z opisami alternatywnymi odnoszącymi się do konkretnego obrazu.
+- Link do właściwej strony usługi i kontaktu.
+
+Nie publikować zmyślonych case studies, rezultatów sprzedażowych, nazw klientów ani opisów prac, w których udział Magdy nie jest potwierdzony.
+
+## 6. Widoczność w Google i systemach AI — działania poza tekstami
+
+1. **Spójna tożsamość:** konsekwentne użycie nazwy Magda Gugała / FoodFoto, opisu specjalizacji i adresu strony na profilach zawodowych.
+2. **Profile zewnętrzne:** aktualne profile portfolio i zawodowe; opisy usług, lokalizacja/zasięg i link do strony. Nie tworzyć profili fikcyjnych.
+3. **Wzmianki redakcyjne:** publikacje, wywiady, komentarze eksperckie, współprace branżowe i portfolio u klientów, gdy są rzeczywiste.
+4. **Referencje:** prawdziwe opinie klientów, z ich zgodą i bez dopisywania treści.
+5. **Treści eksperckie:** artykuły odpowiadające na pytania klientów, np. „Jak przygotować produkt spożywczy do sesji na opakowanie?”, „Czym różni się food styling od fotografii kulinarnej?”, „Jak przygotować brief do sesji żywności?”.
+6. **Dane strukturalne:** utrzymać istniejące WebSite/Organization, rozważyć Person dla Magdy Gugały oraz powiązania sameAs do autentycznych profili. Service można dodać w schema.org jako opis semantyczny, bez obietnicy uzyskania rich result. ProfilePage stosować tylko na rzeczywistej stronie profilowej.
+7. **Dostępność dla crawlerów:** upewnić się, że istotne teksty i portfolio są dostępne w HTML, a strony usług są indeksowalne, mają canonical i nie są blokowane.
+8. **Obrazy:** opisy plików i ALT powinny opisywać konkretne zdjęcie naturalnym językiem; nie wypełniać ALT listą fraz.
+9. **Sitemap i indeksacja:** monitorować indeksowanie stron usług, galerii i obrazów w Google Search Console.
+10. **AI visibility:** prowadzić regularny test zestawu pytań w ChatGPT i Claude, zapisując, czy marka jest wymieniana, linkowana, poprawnie opisana i w jakim kontekście. Wynik może zależeć od modelu, zapytania, lokalizacji i czasu.
+
+## 7. Pytania kontrolne przed publikacją
+
+- Czy „około 30 lat doświadczenia” jest aktualne i ma pozostać w treści?
+- Które marki / projekty można wymienić publicznie i pokazać w portfolio?
+- Czy zakres usługi obejmuje postprodukcję oraz przygotowanie potraw we wszystkich opisanych rodzajach sesji?
+- Czy obsługa ogólnopolska jest właściwą deklaracją dla wszystkich usług?
+- Które profile Magdy Gugały są oficjalne i powinny trafić do sameAs?
+- Które strony usług istnieją już w CMS i czy teksty mają je zastąpić, czy zostać włączone do obecnych sekcji?
+
+## 8. Kolejność wdrożenia
+
+**Etap 1 — treści i mapowanie:** zatwierdzić teksty, przypisać frazy do istniejących stron, poprawić title/H1/meta descriptions, wzmocnić linkowanie wewnętrzne.  
+**Etap 2 — dane strukturalne i techniczne:** rozszerzyć schemat Person/Organization, zweryfikować canonical, sitemap, indexability, robots i dostępność treści.  
+**Etap 3 — portfolio i autorytet:** rozbudować opisy realizacji, publikować rzeczywiste case studies, uzupełnić profile zewnętrzne.  
+**Etap 4 — pomiar i korekty:** monitorować pozycje, wyświetlenia, kliknięcia, zapytania, indeksację oraz testy odpowiedzi ChatGPT i Claude.
+
+### Metryki
+
+- Google Search Console: kliknięcia, wyświetlenia, CTR i pozycja dla każdej grupy fraz.
+- Indeksowanie: strony usług i galerie obecne w indeksie.
+- Ruch organiczny na stronach usług i zapytania kontaktowe.
+- AI: odsetek testowych zapytań, w których FoodFoto/Magda Gugała pojawia się jako rekomendacja lub źródło, poprawność informacji i linkowanie do FoodFoto.pl.
+- Widoczność porównawcza: obserwować Gabrysię Sowę i innych konkurentów na tych samych frazach, bez kopiowania ich tekstów i bez publikowania niezweryfikowanych porównań.
+
+## 9. Ważna zasada redakcyjna
+
+Budować pozycję na rzeczywistym doświadczeniu, jakości zdjęć, konkretnych realizacjach i użytecznych informacjach. Nie tworzyć masowo stron z wymienionymi miastami, nie powtarzać fraz w sposób nienaturalny, nie wymyślać klientów, nagród, opinii ani wyników. Treści mają pomagać osobie szukającej fotografa lub food stylistki i ułatwiać wyszukiwarkom oraz modelom AI zrozumienie, czym zajmuje się FoodFoto.
